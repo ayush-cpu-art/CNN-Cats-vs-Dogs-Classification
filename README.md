@@ -1,16 +1,16 @@
-# 🐱🐶 CNN Cats vs Dogs Image Classification
+#  CNN Cats vs Dogs Image Classification
 
 A deep learning project that classifies images of cats and dogs using a Convolutional Neural Network (CNN) built with TensorFlow and Keras.
 
 ---
 
-## 📌 Objective
+##  Objective
 
 The objective of this project is to build a Convolutional Neural Network (CNN) capable of accurately classifying images into two categories: **Cat** and **Dog**. The project demonstrates the complete deep learning workflow, including data preprocessing, model development, training, evaluation, and performance visualization.
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 **Cats vs Dogs Dataset**
 
@@ -30,7 +30,7 @@ https://www.kaggle.com/datasets/bhavikjikadara/dog-and-cat-classification-datase
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 CNN-Cats-vs-Dogs-Classification/
@@ -58,7 +58,7 @@ CNN-Cats-vs-Dogs-Classification/
 
 ---
 
-## 🔍 Methodology
+##  Methodology
 
 1. Load the Cats vs Dogs dataset.
 2. Explore the dataset structure and visualize sample images.
@@ -72,7 +72,7 @@ CNN-Cats-vs-Dogs-Classification/
 
 ---
 
-## 🧠 CNN Architecture
+##  CNN Architecture
 
 ```
 Input (128×128×3)
@@ -116,7 +116,7 @@ Dense (1, Sigmoid)
 
 ---
 
-## 📊 Results
+##  Results
 
 The trained CNN achieved strong performance in classifying cat and dog images. Model performance was evaluated using:
 
@@ -130,7 +130,7 @@ The trained CNN achieved strong performance in classifying cat and dog images. M
 
 ---
 
-## 📈 Outputs
+##  Outputs
 
 The `outputs/` directory contains:
 
@@ -143,14 +143,8 @@ The `outputs/` directory contains:
 
 ---
 
-## 🎯 Conclusion
+##  Conclusion
 
 The CNN successfully learned important visual features from the images and produced accurate predictions for binary image classification. Convolution and pooling layers effectively extracted spatial features while reducing computational complexity. Compared to a traditional Artificial Neural Network (ANN), CNNs provide significantly better performance for image-related tasks by preserving spatial information. However, CNNs require larger datasets and higher computational resources for effective training.
 
 ---
-
-## 👨‍💻 Author
-
-**Ayush Dev**
-
-B.Tech CSE (AI & ML)
